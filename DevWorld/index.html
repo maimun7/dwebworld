@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High-Converting Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main>
+    
+        <div class="page-container">
+    <header>
+      <p class="brand bordered">BY DWEBMEDIA • AUSTRALIA</p>
+      <h1 style="line-height: 1;">Get a High-Converting <br><span class="highlight">Landing Page</span> <br> from ($649 AUD)</h1>
+      <p class="subtitle">Or Bundle with a Professional <span class="highlight-link">eBook</span> for <br> Just $649 AUD</p>
+    </header>
+
+    <p class="description">
+      Our easy-to-use landing page builder helps you create a professional landing page in minutes.
+      Perfect for generating leads, promoting offers, and growing your business online.
+    </p>
+
+    <div class="cta-buttons">
+      <button class="btn btn-primary">🎉 GET STARTED NOW &nbsp;→</button>
+      <button class="btn btn-secondary">💬 BOOK A FREE CALL WITH US</button>
+    </div>
+
+    <div class="countdown-section">
+      <p class="special-offer">🔥 SPECIAL OFFER ENDS IN:</p>
+      <div id="countdown" class="countdown-timer">
+        <div class="timer-wrapper">
+          <div class="timer-box"><span id="days">00</span></div>
+          <span class="label">Days</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="timer-wrapper">
+          <div class="timer-box"><span id="hours">00</span></div>
+          <span class="label">Hours</span>
+        </div>
+        <div class="separator">:</div>
+        <div class="timer-wrapper">
+          <div class="timer-box"><span id="minutes">00</span></div>
+          <span class="label">Minutes</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Simple Countdown Function (Days, Hours, Minutes only)
+    let target = new Date();
+    target.setDate(target.getDate() + 2); // 2 days from now
+
+    function countdown() {
+      let now = new Date();
+      let diff = target - now;
+
+      if (diff <= 0) {
+        document.getElementById("countdown").innerHTML = "🎉 OFFER ENDED!";
+        clearInterval(timer);
+        return;
+      }
+
+      let days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      let hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      let mins = Math.floor((diff / (1000 * 60)) % 60);
+
+      document.getElementById("days").textContent = days.toString().padStart(2, "0");
+      document.getElementById("hours").textContent = hours.toString().padStart(2, "0");
+      document.getElementById("minutes").textContent = mins.toString().padStart(2, "0");
+    }
+
+    let timer = setInterval(countdown, 1000);
+    countdown();
+  </script>
+    <!--- footer -->
+
+    <div class="bottom-offer-bar">
+        <div class="offer-text">
+            <strong>Limited Time Offer - Save $200 on Package 2!</strong>
+            <span>Get your high-converting landing page + eBook for just $649 AUD</span>
+        </div>
+        <button class="btn btn-buy-now">🛒 BUY NOW</button>
+    </div>
+
+
+    <!-- ----------------------------------- -->
+    
+        <!-- Section 2: Challenges Starts Here -->
+<section class="challenges-section-2">
+    <h2 style="line-height: 1;">Tired of Struggling to Generate <br><strong class="highlight">Leads Online?</strong></h2>
+    <p class="section-subheading">Most agencies and small business owners face these common challenges when trying to generate leads online:</p>
+    
+    <div class="challenges-grid-2">
+        <div class="challenge-box-2">
+            <img src="money.png" alt="Tools Icon">
+            <p>Wasting time & money on poor quality tools?</p>
+        </div>
+        <div class="challenge-box-2">
+            <img src="thinking.png" alt="Thinking Icon">
+            <p>No clue what to include in a lead magnet?</p>
+        </div>
+        <div class="challenge-box-2">
+            <img src="target.png" alt="Target Icon">
+            <p>Need advice but not sure if you're on the right track?</p>
+        </div>
+    </div>
+    
+    <div class="truth-section-2">
+        <p class="truth-intro">The truth is, you don't need a website.</p>
+        <h3>You need a <span class="highlight">LANDING PAGE.</span></h3>
+        <p>Your first impression matters. Too often, websites fail to deliver value-packed experiences that convert visitors into paying customers. A landing page is laser-focused on ONE goal – capturing leads and driving conversions.</p>
+    </div>
+</section>
+<!-- Section 2: Challenges Ends Here -->
+    
+    
+
+        <!-- Pricing Section Starts Here -->
+
+        <section class="pricing-section">
+  <div class="pricing-title">
+    <span class="pricing-sub">Explore</span>
+    <h2>The Complete Lead Generation<br>Starter Kit — Your Way</h2>
+  </div>
+  <div class="pricing-grid">
+    <!-- Card 1 -->
+    <div class="pricing-card">
+      <div class="card-header">
+        <span class="pricing-badge">POPULAR</span>
+      </div>
+      <div class="card-content">
+        <h3>Landing Page Only <span class="price-special">$549</span></h3>
+        <div class="pricing-amount">
+          <span class="pricing-highlight">$549 AUD</span>
+          <span class="pricing-strike">$997</span>
+        </div>
+        <ul class="pricing-features">
+          <li>Landing Page template (worth $997)</li>
+          <li>Professional copywriting framework</li>
+          <li>Mobile-responsive design</li>
+          <li>Fast loading speed</li>
+          <li>SEO optimized</li>
+        </ul>
+        <button class="pricing-btn pricing-btn-orange">🎉 GET STARTED NOW</button>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="pricing-card-2">
+      <div class="card-header">
+        <span class="pricing-badge best">BEST VALUE</span>
+      </div>
+      <div class="card-content">
+        <h3>Landing Page <span class="plus">+</span> <span class="highlight">eBook</span></h3>
+        <div class="pricing-amount">
+          <span class="pricing-highlight">$649 AUD</span>
+          <span class="pricing-strike">$1,497</span>
+        </div>
+        <ul class="pricing-features">
+          <li>Everything in Landing Page Only</li>
+          <li>Professional eBook template</li>
+          <li>Lead magnet strategy guide</li>
+          <li>Email integration setup</li>
+          <li>Conversion optimization tips</li>
+        </ul>
+        <button class="pricing-btn pricing-btn-yellow">⚡ GET THE BUNDLE NOW</button>
+      </div>
+    </div>
+  </div>
+  <button class="pricing-cta">🎯 YES, I WANT THIS!</button>
+</section>
+<!-- Pricing Section Ends Here -->
+    
+    
+
+    
+        <!-- Proven Track Record Section Starts Here -->
+<section class="track-record-section">
+    <h2>Proven Track <span class="highlight">Record</span></h2>
+    <p class="section-subheading">Numbers that speak louder than words</p>
+
+    <div class="metrics-grid">
+        <!-- Metric 1: Happy Clients -->
+        <div class="metric-box">
+            <i class="fas fa-users"></i>
+            <p class="metric-number">500+</p>
+            <p class="metric-title">Happy Clients</p>
+            <p class="metric-description">Australian businesses trust us</p>
+        </div>
+
+        <!-- Metric 2: Average ROI -->
+        <div class="metric-box">
+            <i class="fas fa-chart-line"></i>
+            <p class="metric-number">300%</p>
+            <p class="metric-title">Average ROI</p>
+            <p class="metric-description">Our clients see real results</p>
+        </div>
+
+        <!-- Metric 3: Satisfaction Rate -->
+        <div class="metric-box">
+            <i class="fas fa-medal"></i>
+            <p class="metric-number">98%</p>
+            <p class="metric-title">Satisfaction Rate</p>
+            <p class="metric-description">Clients who recommend us</p>
+        </div>
+
+        <!-- Metric 4: Quick Turnaround -->
+        <div class="metric-box">
+            <i class="fas fa-bolt"></i>
+            <p class="metric-number">48hrs</p>
+            <p class="metric-title">Quick Turnaround</p>
+            <p class="metric-description">From concept to launch</p>
+        </div>
+    </div>
+</section>
+<!-- Proven Track Record Section Ends Here -->
+
+
+
+
+
+<!-- Portfolio Section Starts Here -->
+<section class="portfolio-section">
+    <h2>Our <span class="highlight">Portfolio</span></h2>
+    <p class="section-subheading">Real results from real Australian businesses we've helped transform</p>
+
+    <!-- Category 1: Landing Page Designs -->
+    <div class="portfolio-category">
+        <h3 class="portfolio-category-title">Landing Page <span class="highlight">Designs</span></h3>
+        <div class="portfolio-items">
+            <!-- Card 1 -->
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img src="healthcare.png" alt="Health & Wellness Landing Page">
+                    <span class="category-tag healthcare">Healthcare</span>
+                </div>
+                <div class="portfolio-content">
+                    <h4>Health & Wellness Landing Page</h4>
+                    <p>High-converting landing page for wellness center</p>
+                    <a href="#" class="view-project">View Project ↗</a>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img src="realEstate.png" alt="Real Estate Landing Page">
+                    <span class="category-tag real-estate">Real Estate</span>
+                </div>
+                <div class="portfolio-content">
+                    <h4>Real Estate Landing Page</h4>
+                    <p>Property showcase with lead capture forms</p>
+                    <a href="#" class="view-project">View Project ↗</a>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img src="eCommerce.png" alt="E-commerce Product Launch">
+                    <span class="category-tag e-commerce">E-commerce</span>
+                </div>
+                <div class="portfolio-content">
+                    <h4>E-commerce Product Launch</h4>
+                    <p>Product launch page with conversion optimization</p>
+                    <a href="#" class="view-project">View Project ↗</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Category 2: Professional eBook Designs -->
+    <div class="portfolio-category">
+        <h3 class="portfolio-category-title">Professional <span class="highlight">eBook</span> Designs</h3>
+        <div class="portfolio-items">
+            <!-- Card 4 -->
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img src="digitalMar.png" alt="Digital Marketing Guide">
+                    <span class="category-tag marketing">Marketing</span>
+                </div>
+                <div class="portfolio-content">
+                    <h4>Digital Marketing Guide</h4>
+                    <p>Complete guide to modern digital marketing strategies</p>
+                    <a href="#" class="view-project">View Project ↗</a>
+                </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img src="business.png" alt="Business Growth eBook">
+                    <span class="category-tag business">Business</span>
+                </div>
+                <div class="portfolio-content">
+                    <h4>Business Growth eBook</h4>
+                    <p>Proven strategies for scaling your business</p>
+                    <a href="#" class="view-project">View Project ↗</a>
+                </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img src="sales.png" alt="Lead Generation Masterclass">
+                    <span class="category-tag sales">Sales</span>
+                </div>
+                <div class="portfolio-content">
+                    <h4>Lead Generation Masterclass</h4>
+                    <p>Advanced techniques for generating quality leads</p>
+                    <a href="#" class="view-project">View Project ↗</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Portfolio Section Ends Here -->
+
+
+
+<!-- Why Work With Us Section -->
+<section class="why-work-section">
+    <h2>Why Work With Us?</h2>
+    <div class="why-work-grid">
+        <div class="why-card">
+            <div class="why-icon success-bg"><i class="fas fa-check-square"></i></div>
+            <div>
+                <h4>PROVEN TEMPLATES</h4>
+                <span>Battle-tested templates that convert</span>
+            </div>
+        </div>
+        <div class="why-card why-outline">
+            <div class="why-icon orange-bg"><i class="fas fa-coins"></i></div>
+            <div>
+                <h4>SAVE TIME & MONEY</h4>
+                <span>No expensive agency fees or lengthy development</span>
+            </div>
+        </div>
+        <div class="why-card">
+            <div class="why-icon pink-bg"><i class="fas fa-palette"></i></div>
+            <div>
+                <h4>EASY TO CUSTOMIZE</h4>
+                <span>Simple to edit and make your own</span>
+            </div>
+        </div>
+        <div class="why-card">
+            <div class="why-icon yellow-bg"><i class="fas fa-star"></i></div>
+            <div>
+                <h4>PROFESSIONAL QUALITY</h4>
+                <span>Designed by experts for maximum impact</span>
+            </div>
+        </div>
+    </div>
+    <div class="why-footer">
+        <span>+ Your plan will be delivered within 3–5 business days</span><br>
+        <span class="why-ready">🎯</i> Ready to start generating leads?</span>
+    </div>
+</section>
+<!-- Why Work With Us Section End -->
+
+
+
+
+
+
+<!-- -------------------------------------------- -->
+
+<section class="how-works-section">
+  <h2><span>See </span><span class="highlight">How It Works</span></h2>
+  <p class="how-works-desc">
+    Watch this quick video to understand our process and how we’ll transform your business
+  </p>
+  <div class="how-works-video-block">
+    <div class="how-works-video-frame">
+      <img src="lTh.png" alt="Process Video Thumbnail" class="how-works-video-img" />
+      <span class="how-works-play">
+        <i class="fas fa-play"></i>
+      </span>
+    </div>
+    <div class="how-works-explained">
+      <div class="explained-title">Our 3-Step Process Explained</div>
+      <div class="explained-desc">
+        Learn how we take your business from invisible to unstoppable in just 48 hours
+      </div>
+    </div>
+  </div>
+  <div class="how-works-steps">
+    <div class="how-step">
+      <div class="how-step-num">1</div>
+      <div>
+        <h4>Share Your Vision</h4>
+        <p>Tell us about your business and goals</p>
+      </div>
+    </div>
+    <div class="how-step">
+      <div class="how-step-num">2</div>
+      <div>
+        <h4>We Create Magic</h4>
+        <p>Our team designs your high-converting assets</p>
+      </div>
+    </div>
+    <div class="how-step">
+      <div class="how-step-num">3</div>
+      <div>
+        <h4>Launch &amp; Grow</h4>
+        <p>Go live and watch your business explode</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-------------------------------------------->
+
+<section class="testimonial-section">
+  <h2><span>See What Our </span><span class="highlight">Clients Say</span></h2>
+  <p class="testimonial-desc">
+    Real stories from Australian businesses that transformed their online presence
+  </p>
+  <div class="testimonial-grid">
+    <!-- Card 1 -->
+    <div class="testimonial-card">
+      <div class="testimonial-thumb">
+        <img src="VdTh.png" alt="Testimonial 1">
+        <span class="testimonial-play"><i class="fas fa-play"></i></span>
+      </div>
+      <div class="testimonial-card-content">
+        <div class="testimonial-name">Sarah Mitchell</div>
+        <div class="testimonial-company">Melbourne Wellness Co.</div>
+        <div class="testimonial-highlight">Increased Leads by 300%</div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="testimonial-card">
+      <div class="testimonial-thumb">
+        <img src="VdTh.png" alt="Testimonial 2">
+        <span class="testimonial-play"><i class="fas fa-play"></i></span>
+      </div>
+      <div class="testimonial-card-content">
+        <div class="testimonial-name">James Cooper</div>
+        <div class="testimonial-company">Sydney Property Group</div>
+        <div class="testimonial-highlight">ROI Improved by 250%</div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="testimonial-card">
+      <div class="testimonial-thumb">
+        <img src="lTh.png" alt="Testimonial 3">
+        <span class="testimonial-play"><i class="fas fa-play"></i></span>
+      </div>
+      <div class="testimonial-card-content">
+        <div class="testimonial-name">Emma Roberts</div>
+        <div class="testimonial-company">Brisbane Digital Agency</div>
+        <div class="testimonial-highlight">Conversion Rate Doubled</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!--------------------Review------------------------->
+
+<section class="review-section">
+  <h2><span>What Our </span><span class="highlight">Clients Say</span></h2>
+  <p class="review-desc">Here's what real businesses are saying about our lead generation starter kit:</p>
+  <div class="review-grid">
+    <!-- Card 1 -->
+    <div class="review-card">
+      <div class="review-stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <div class="review-quote">
+        “The landing page template was exactly what we needed. Within a week, we saw a 300% increase in lead generation. Highly recommend!”
+      </div>
+      <div class="review-person">
+        <span class="review-person-name">Sarah Johnson</span><br>
+        <span class="review-person-pos">Marketing Director • TechStart Inc</span>
+      </div>
+      <div class="review-divider"></div>
+      <div class="review-keys-title">Key Results:</div>
+      <ul class="review-keys">
+        <li><span style="color: #ffc105">✔</span> 300% increase in leads</li>
+        <li><span style="color: #ffc105">✔</span> Saved $5,000 in agency fees</li>
+        <li><span style="color: #ffc105">✔</span> Launched in just 3 days</li>
+      </ul>
+    </div>
+    <!-- Card 2 -->
+    <div class="review-card">
+      <div class="review-stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <div class="review-quote">
+        “Outstanding quality and support. The eBook bundle helped us create a complete lead generation system. Best investment we made this year.”
+      </div>
+      <div class="review-person">
+        <span class="review-person-name">Michael Chen</span><br>
+        <span class="review-person-pos">Business Owner • Digital Solutions</span>
+      </div>
+      <div class="review-divider"></div>
+      <div class="review-keys-title">Key Results:</div>
+      <ul class="review-keys">
+        <li><span style="color: #ffc105">✔</span> Generated 500+ leads in first month</li>
+        <li><span style="color: #ffc105">✔</span> Improved conversion rate by 45%</li>
+        <li><span style="color: #ffc105">✔</span> Professional results without the cost</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- ------------------------------ -->
+
+
+
+<!-- ----------------------------------- -->
+ 
+
+
+<section class="trusted-section">
+  <div class="trusted-header">
+    <div class="google-rating-badge">
+      <img src="google.png" alt="Google" class="google-logo-img">
+      <span class="google-stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </span>
+      <span class="google-score">4.9/5.0</span>
+    </div>
+    <h2>Trusted by <span class="trusted-orange">Australian Businesses</span></h2>
+    <p class="trusted-subtitle">Join hundreds of satisfied clients across Australia</p>
+  </div>
+  <div class="trusted-grid">
+    <!-- Card 1 -->
+    <div class="trusted-card">
+      <div class="trusted-card-top">
+        <div class="trusted-avatar">
+          <img src="mchl.png" alt="Michael Anderson"/>
+        </div>
+        <div class="trusted-person-details">
+          <div class="trusted-name">Michael Anderson</div>
+          <div class="trusted-location">Sydney, NSW</div>
+        </div>
+        <div class="trusted-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+      </div>
+      <div class="trusted-quote">
+        DWebWorld transformed our online presence completely. The landing page they created generated more leads in one month than our old site did in a year. Highly recommend!
+      </div>
+      <div class="trusted-time">2 weeks ago</div>
+    </div>
+    <!-- Card 2 -->
+    <div class="trusted-card">
+      <div class="trusted-card-top">
+        <div class="trusted-avatar">
+          <img src="lisa.png" alt="Lisa Nguyen"/>
+        </div>
+        <div class="trusted-person-details">
+          <div class="trusted-name">Lisa Nguyen</div>
+          <div class="trusted-location">Melbourne, VIC</div>
+        </div>
+        <div class="trusted-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+      </div>
+      <div class="trusted-quote">
+        Professional, responsive, and results-driven. The eBook package was worth every penny. Our lead conversion increased by 280% within 3 months.
+      </div>
+      <div class="trusted-time">1 month ago</div>
+    </div>
+    <!-- Card 3 -->
+    <div class="trusted-card">
+      <div class="trusted-card-top">
+        <div class="trusted-avatar">
+          <img src="devit.png" alt="David Thompson"/>
+        </div>
+        <div class="trusted-person-details">
+          <div class="trusted-name">David Thompson</div>
+          <div class="trusted-location">Brisbane, QLD</div>
+        </div>
+        <div class="trusted-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+      </div>
+      <div class="trusted-quote">
+        Best investment we made for our business. The team understood our needs perfectly and delivered beyond expectations. The support has been outstanding!
+      </div>
+      <div class="trusted-time">1 month ago</div>
+    </div>
+    <!-- Card 4 -->
+    <div class="trusted-card">
+      <div class="trusted-card-top">
+        <div class="trusted-avatar">
+          <img src="rachelG.png" alt="Rachel Green"/>
+        </div>
+        <div class="trusted-person-details">
+          <div class="trusted-name">Rachel Green</div>
+          <div class="trusted-location">Perth, WA</div>
+        </div>
+        <div class="trusted-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+      </div>
+      <div class="trusted-quote">
+        Working with DWebWorld was a game-changer. Their landing page design is not only beautiful but converts like crazy. We’ve seen a 350% increase in qualified leads.
+      </div>
+      <div class="trusted-time">2 months ago</div>
+    </div>
+  </div>
+</section>
+
+<!-- ----------------------------------------------- -->
+
+<!-- -----------------Guarenty------------------------------------------ -->
+
+
+
+
+<section class="guarantee-section">
+  <h2 class="guarantee-title">
+    Our <span class="orange-text">Iron-Clad</span> Guarantee
+  </h2>
+  <p class="guarantee-subtitle">
+    Your success is guaranteed. We stand behind our work 100%
+  </p>
+  <div class="guarantee-grid">
+    <div class="guarantee-card">
+      <div class="guarantee-icon-wrap"><i class="fa-solid fa-thumbs-up"></i></div>
+      <h3 class="guarantee-card-title">100% Satisfaction Guarantee</h3>
+      <p class="guarantee-card-text">
+        If you’re not happy with the result, we’ll revise it until you are – no questions asked.
+      </p>
+    </div>
+    <div class="guarantee-card">
+      <div class="guarantee-icon-wrap"><i class="fa-solid fa-repeat"></i></div>
+      <h3 class="guarantee-card-title">Unlimited Revisions</h3>
+      <p class="guarantee-card-text">
+        We work with you until it’s perfect. Your success is our success.
+      </p>
+    </div>
+    <div class="guarantee-card">
+      <div class="guarantee-icon-wrap"><i class="fa-solid fa-clock"></i></div>
+      <h3 class="guarantee-card-title">On-Time Delivery</h3>
+      <p class="guarantee-card-text">
+        We respect your deadlines. Get your landing page or eBook within 48 hours, guaranteed.
+      </p>
+    </div>
+    <div class="guarantee-card">
+      <div class="guarantee-icon-wrap"><i class="fa-solid fa-shield-halved"></i></div>
+      <h3 class="guarantee-card-title">Money-Back Promise</h3>
+      <p class="guarantee-card-text">
+        If we don’t deliver what we promised, you get a full refund. Zero risk for you.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- -------------------------------------------- -->
+
+
+<!-- -------------------  About section start ---------------------------- -->
+
+
+
+<section class="about-section">
+  <div class="about-container">
+    <div class="about-main">
+      <h2 class="about-title">About <span class="about-orange">DWebWorld</span></h2>
+      <p class="about-main-text">
+        We're a team of passionate digital marketing experts based in Australia, dedicated to helping businesses like yours thrive online. Since 2017, we've been crafting high-converting landing pages and lead generation tools that deliver real, measurable results.<br><br>
+        What started as a small web design agency has grown into a full-service digital marketing powerhouse. We've helped over 500 Australian businesses across various industries transform their online presence and achieve their growth goals.<br><br>
+        Our mission is simple: Create beautiful, conversion-optimized landing pages that turn visitors into customers. We combine stunning design with proven marketing psychology to deliver results that exceed expectations.
+      </p>
+    </div>
+    <div class="about-metrics">
+      <div class="about-metric">
+        <div class="about-metric-icon"><i class="fa-solid fa-user-group"></i></div>
+        <div class="about-metric-number">500+</div>
+        <div class="about-metric-label">Happy Clients</div>
+      </div>
+      <div class="about-metric">
+        <div class="about-metric-icon"><i class="fa-solid fa-bullseye"></i></div>
+        <div class="about-metric-number">95%</div>
+        <div class="about-metric-label">Success Rate</div>
+      </div>
+      <div class="about-metric">
+        <div class="about-metric-icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+        <div class="about-metric-number">280%</div>
+        <div class="about-metric-label">Avg. Lead Increase</div>
+      </div>
+      <div class="about-metric">
+        <div class="about-metric-icon"><i class="fa-solid fa-user-tie"></i></div>
+        <div class="about-metric-number">7+</div>
+        <div class="about-metric-label">Years Experience</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- -------------------------------------------- -->
+
+
+<!-- --------------------  Compare section ------------------------ -->
+
+
+<section class="compare-section">
+  <h2 class="compare-title">
+    Why Choose <span class="compare-orange">DWebWorld</span>?
+  </h2>
+  <p class="compare-subtitle">
+    See how we stack up against other agencies
+  </p>
+  <div class="compare-table-wrap">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th class="compare-feature">Feature</th>
+          <th style="background: #f970151a; color: #f97015;">DWebWorld</th>
+          <th>Other Agencies</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="compare-left">Custom Landing Page Design</td>
+          <td class="compare-mid"><span class="compare-check"><i class="fa-solid fa-check"></i></span></td>
+          <td style="color: #a6a6a6; font-size: 16px; font-weight: normal;">Template-based</td>
+        </tr>
+        <tr>
+          <td class="compare-left">Professional eBook Creation</td>
+          <td class="compare-mid"><span class="compare-check"><i class="fa-solid fa-check"></i></span></td>
+          <td><span class="compare-cross"><i class="fa-solid fa-xmark"></i></span></td>
+        </tr>
+        <tr>
+          <td class="compare-left">Conversion Optimization</td>
+          <td class="compare-mid"><span class="compare-check"><i class="fa-solid fa-check"></i></span></td>
+          <td style="color: #a6a6a6; font-size: 16px; font-weight: normal;">Basic</td>
+        </tr>
+        <tr>
+          <td class="compare-left">Mobile-Responsive Design</td>
+          <td class="compare-mid"><span class="compare-check"><i class="fa-solid fa-check"></i></span></td>
+          <td><span class="compare-check"><i class="fa-solid fa-check"></i></span></td>
+        </tr>
+        <tr>
+          <td class="compare-left">Dedicated Support</td>
+          <td class="compare-mid"><span class="compare-strong-text">24/7</span></td>
+          <td style="color: #a6a6a6; font-size: 16px; font-weight: normal;">Business hours only</td>
+        </tr>
+        <tr>
+          <td class="compare-left">Turnaround Time</td>
+          <td class="compare-mid"><span class="compare-strong-text">5-7 days</span></td>
+          <td style="color: #a6a6a6; font-size: 16px; font-weight: normal;" >2-4 weeks</td>
+        </tr>
+
+        
+        <tr>
+          <td class="compare-left">Unlimited Revisions</td>
+          <td class="compare-mid"><span class="compare-check"><i class="fa-solid fa-check"></i></span></td>
+          <td style="color: #a6a6a6; font-size: 16px; font-weight: normal;" >2-3 revisions</td>
+        </tr>
+        <tr>
+          <td class="compare-left">Lead Magnet Strategy</td>
+          <td class="compare-mid"><span class="compare-check"><i class="fa-solid fa-check"></i></span></td>
+          <td><span class="compare-cross"><i class="fa-solid fa-xmark"></i></span></td>
+        </tr>
+        <tr>
+          <td class="compare-left">SEO Optimization</td>
+          <td class="compare-mid"><span class="compare-check"><i class="fa-solid fa-check"></i></span></td>
+          <td style="color: #a6a6a6; font-size: 16px; font-weight: normal;" >Basic</td>
+        </tr>
+        <tr>
+          <td class="compare-left">Money-Back Guarantee</td>
+          <td class="compare-mid"><span class="compare-strong-text">30 days</span></td>
+          <td><span class="compare-cross"><i class="fa-solid fa-xmark"></i></span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- -------------------------------------------- -->
+
+
+<!-- ------------  Business section end-------------------------------- -->
+
+<section class="cities-section">
+  <h2 class="cities-title">Serving Businesses <span class="cities-orange">Across Australia</span></h2>
+  <p class="cities-subtitle">
+    From coast to coast, we help Australian businesses generate more leads and grow their online presence
+  </p>
+  <div class="cities-grid">
+    <div class="cities-card">
+      <div class="cities-emoji">🌉</div>
+      <div class="cities-name">Sydney</div>
+      <div class="cities-region">📍 NSW</div>
+    </div>
+    <div class="cities-card">
+      <div class="cities-emoji">☕</div>
+      <div class="cities-name">Melbourne</div>
+      <div class="cities-region">📍 VIC</div>
+    </div>
+    <div class="cities-card">
+      <div class="cities-emoji">🌞</div>
+      <div class="cities-name">Brisbane</div>
+      <div class="cities-region">📍 QLD</div>
+    </div>
+    <div class="cities-card">
+      <div class="cities-emoji">🌊</div>
+      <div class="cities-name">Perth</div>
+      <div class="cities-region">📍 WA</div>
+    </div>
+    <div class="cities-card">
+      <div class="cities-emoji">🍷</div>
+      <div class="cities-name">Adelaide</div>
+      <div class="cities-region">📍 SA</div>
+    </div>
+    <div class="cities-card">
+      <div class="cities-emoji">🏛️</div>
+      <div class="cities-name">Canberra</div>
+      <div class="cities-region">📍 ACT</div>
+    </div>
+    <div class="cities-card">
+      <div class="cities-emoji">🏖️</div>
+      <div class="cities-name">Gold Coast</div>
+      <div class="cities-region">📍 QLD</div>
+    </div>
+    <div class="cities-card">
+      <div class="cities-emoji">⚓</div>
+      <div class="cities-name">Newcastle</div>
+      <div class="cities-region">📍 NSW</div>
+    </div>
+  </div>
+  <p class="cities-contact">Don’t see your city? <span class="cities-contact-link">Contact us</span> — we serve all of Australia!</p>
+</section>
+
+
+<!-- ------------  Business section end -------------------------------- -->
+
+
+
+<!-- ------------  Ask Question sectin start -------------------------------- -->
+
+
+
+
+<section class="faq-section">
+  <h2 class="faq-title">Frequently Asked Questions</h2>
+  <div class="accordion faq-accordion" id="faqAccordion">
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+          How do I download the templates?
+        </button>
+      </h2>
+      <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          After purchase, you'll receive instant access to download all templates. You'll get a confirmation email with download links and access to your customer portal.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+          Do I need technical skills to use these?
+        </button>
+      </h2>
+      <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          No technical skills required! Our templates are designed to be user-friendly and come with step-by-step instructions. If you can use basic software, you can customize these templates.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+          What if I need help or support?
+        </button>
+      </h2>
+      <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          We offer comprehensive support through email and our help center. Most customers get responses within 24 hours on business days.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+          Can I use these for clients?
+        </button>
+      </h2>
+      <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes! Our commercial license allows you to use these templates for your clients. Perfect for agencies and freelancers.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+          What if I'm not satisfied?
+        </button>
+      </h2>
+      <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          We offer a 30-day money-back guarantee. If you're not completely satisfied with your purchase, just contact us for a full refund.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+          Do you offer customization services?
+        </button>
+      </h2>
+      <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+        <div class="accordion-body">
+          Yes! We offer custom design services for an additional fee. Contact us to discuss your specific needs and get a custom quote.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- ------------  Ask Question sectin end -------------------------------- -->
+
+
+<!-- ------------ Last section start -------------------------------- -->
+
+
+<section class="lcta-section">
+  <div class="lcta-content">
+    <h2>
+      Ready to Start Generating Leads with<br>
+      <span class="cta-highlight" style="color: #f97015;">Your Own Landing Page?</span>
+    </h2>
+    <p class="lcta-desc">
+      No credit card required to get started — simply choose your package and transform your online presence today!
+    </p>
+    <button class="lcta-btn"><span>🎉</span> GET STARTED NOW</button>
+    <ul class="lcta-benefits">
+      <li><span class="checkmark">✔</span> Instant Access</li>
+      <li><span class="checkmark">✔</span> 30-Day Money-Back Guarantee</li>
+      <li><span class="checkmark">✔</span> Professional Support</li>
+    </ul>
+  </div>
+</section>
+<hr>
+
+<!-- ------------  Last section end -------------------------------- -->
+
+
+
+<!-- ------------  Dfooter end -------------------------------- -->
+
+
+
+
+<section class="dfooter">
+  <div class="dfooter-main">
+    <div class="dfooter-col dfooter-about">
+      <div class="dfooter-logo">
+        <span class="dfooter-logo-highlight">DWebWorld</span>
+      </div>
+      <div class="dfooter-desc">
+        Australia’s leading landing page and lead generation experts. Transforming businesses since 2017.
+      </div>
+      <div class="dfooter-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="dfooter-col">
+      <div class="dfooter-head">Quick Links</div>
+      <ul>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">About Us</a></li>
+      </ul>
+    </div>
+    <div class="dfooter-col">
+      <div class="dfooter-head">Services</div>
+      <ul>
+        <li><a href="#">Landing Pages</a></li>
+        <li><a href="#">eBook Design</a></li>
+        <li><a href="#">Lead Generation</a></li>
+        <li><a href="#">Conversion Optimization</a></li>
+        <li><a href="#">Digital Strategy</a></li>
+      </ul>
+    </div>
+    <div class="dfooter-col">
+      <div class="dfooter-head">Get in Touch</div>
+      <ul class="dfooter-contact">
+        <li><i class="fas fa-envelope"></i> hello@dwebworld.com.au</li>
+        <li><i class="fas fa-phone"></i> +61 400 000 000</li>
+        <li><i class="fas fa-map-marker-alt"></i> Sydney, Australia</li>
+      </ul>
+    </div>
+  </div>
+  <div class="dfooter-line"></div>
+  <div class="dfooter-feature-row">
+    <div class="dfooter-feature-item">
+      <span class="dfooter-feature-icon dfooter-feature-lock"><i class="fas fa-lock"></i></span>
+      <span>
+        <span class="dfooter-feature-main">Secure Payment</span><br>
+        <span class="dfooter-feature-sub">256-bit SSL</span>
+      </span>
+    </div>
+    <div class="dfooter-feature-item">
+      <span class="dfooter-feature-icon dfooter-feature-check"><i class="fas fa-check"></i></span>
+      <span>
+        <span class="dfooter-feature-main">Money-Back</span><br>
+        <span class="dfooter-feature-sub">30-day guarantee</span>
+      </span>
+    </div>
+    <div class="dfooter-feature-item">
+      <span class="dfooter-feature-icon dfooter-feature-bolt"><i class="fas fa-bolt"></i></span>
+      <span>
+        <span class="dfooter-feature-main">Fast Delivery</span><br>
+        <span class="dfooter-feature-sub">5-7 days</span>
+      </span>
+    </div>
+    <div class="dfooter-feature-item">
+      <span class="dfooter-feature-icon dfooter-feature-au">AU</span>
+      <span>
+        <span class="dfooter-feature-main">Australian Owned</span><br>
+        <span class="dfooter-feature-sub">Local support</span>
+      </span>
+    </div>
+  </div>
+  <div class="dfooter-line"></div>
+  <div class="dfooter-bottom">
+    <span>&copy; 2024 DWebWorld. All rights reserved. ABN: <b>12 345 678 901</b></span>
+    <div class="dfooter-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Refund Policy</a>
+    </div>
+  </div>
+</section>
+
+<!-- ------------  Dfooter end -------------------------------- -->
+
+
+
+
+    </main>
+</body>
+</html>
